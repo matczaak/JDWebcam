@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jd-webcam-controller"
+version = "0.2.0"
+description = "Turns your regular webcam into a virtual Just Dance controller."
+requires-python = ">=3.10"
+dependencies = [
+    "mediapipe>=0.10.20",
+    "opencv-python>=4.8.0",
+    "numpy>=1.26.0",
+    "pillow>=10.0.0",
+    "websockets>=14.0",
+]
